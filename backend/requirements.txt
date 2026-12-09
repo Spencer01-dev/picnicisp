@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic[email]
+email-validator
+requests
+supabase
+python-dotenv
+openai
+httpx
+paramiko

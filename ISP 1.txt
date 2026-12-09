@@ -1,0 +1,76 @@
+BACKEND/ADMIN PANEL
+WHEN EXPO IS RUNNING; #############################################:This will start the API at http://localhost:8000
+cd backend
+.\venv\Scripts\python.exe -m uvicorn app.main:app --reload
+
+###########################################: This will start the web dashboard at http://localhost:3000
+Open another new terminal and run:
+
+powershell
+cd frontend
+npm run dev
+#########################commands to run my backend and fronted##################fronted# 
+In the root directory:
+npm run dev
+##########backend########
+# 1. Activate the virtual environment
+.\venv\Scripts\activate
+cd backend
+source venv/Scripts/activate
+uvicorn app.main:app --reload
+
+
+cd mobile
+npm install --prefer-offline
+
+export NODE_OPTIONS="--dns-result-order=ipv4first"
+npx expo start --clear
+
+SANDBOX @Oscarmunene1
+
+174379
+bfb279f9aa9bdbcf158e97dd71a467cd2e0c893059b10f78e6b72ada1ed2c919
+
+cd /d/CareFlow/careflow
+npm run dev
+
+# cd into backend first
+cd /d/CareFlow/backend
+uvicorn app.main:app --reload
+
+cd d:\Payroll
+git push origin main
+
+cd /d/Payroll/backend
+source .venv/Scripts/activate
+uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+
+cd "c:/Users/SPENCER/Desktop/ISP 1/backend" && source venv/Scripts/activate && uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+
+SMM
+cd c:/Users/SPENCER/Desktop/SMM/backend
+source venv/Scripts/activate
+uvicorn app.main:app --reload --port 8000
+
+git push origin main
+
+cd frontend
+npm install
+npm run dev
+
+
+UPDATE users 
+SET balance = 100000.00 
+WHERE role = 'super_admin';
+
+-- (Optional) Add an audit record to your transaction ledger:
+INSERT INTO transactions (
+    id, user_id, type, amount, balance_before, balance_after,
+    currency, payment_method, status, description, created_at, updated_at
+)
+SELECT 
+    gen_random_uuid(), id, 'deposit', 100000.00, balance, 100000.00,
+    'KES', 'manual', 'completed', 'Super Admin Balance Adjustment', NOW(), NOW()
+FROM users 
+WHERE role = 'super_admin';
+
